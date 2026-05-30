@@ -3712,12 +3712,6 @@
 		(uuid "ff0d2f88-1c58-4600-a9d1-ef16c5e6a6fc")
 	)
 	(junction
-		(at 152.4 130.81)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1cdb4479-e520-4892-837c-5aa4a4b4c2c9")
-	)
-	(junction
 		(at 227.33 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3746,6 +3740,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "985da49e-df0a-4094-b759-58e4f2060e03")
+	)
+	(junction
+		(at 152.4 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9a08c27e-a6e2-4d72-ac72-b2b89183db86")
 	)
 	(junction
 		(at 57.15 177.8)
@@ -3802,6 +3802,16 @@
 			(type default)
 		)
 		(uuid "028d2eea-1f1a-4112-be85-9ed99e36a15c")
+	)
+	(wire
+		(pts
+			(xy 152.4 132.08) (xy 152.4 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08045352-e582-4b20-905b-f8a2d6d5ba69")
 	)
 	(wire
 		(pts
@@ -3905,7 +3915,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 156.21) (xy 151.13 154.94)
+			(xy 147.32 152.4) (xy 147.32 156.21)
 		)
 		(stroke
 			(width 0)
@@ -3965,6 +3975,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 144.78) (xy 151.13 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ac58830-e6ea-4c4c-9bdb-ae92b20c8b79")
+	)
+	(wire
+		(pts
 			(xy 57.15 177.8) (xy 64.77 177.8)
 		)
 		(stroke
@@ -3985,16 +4005,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 156.21) (xy 151.13 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50c7eb5d-144a-4082-8382-98db9d9c48e7")
-	)
-	(wire
-		(pts
 			(xy 63.5 82.55) (xy 88.9 82.55)
 		)
 		(stroke
@@ -4005,13 +4015,13 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 156.21) (xy 153.67 156.21)
+			(xy 151.13 132.08) (xy 152.4 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "565090e0-1027-49c6-9c7b-033a33842c89")
+		(uuid "588b361b-ec8a-4de0-b431-e5caa670ffd9")
 	)
 	(wire
 		(pts
@@ -4125,6 +4135,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 144.78) (xy 156.21 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ff9688f-d181-4518-b617-ba181eb17d0b")
+	)
+	(wire
+		(pts
 			(xy 41.91 185.42) (xy 40.64 185.42)
 		)
 		(stroke
@@ -4152,16 +4172,6 @@
 			(type default)
 		)
 		(uuid "8ffad57e-f55e-4aae-b5dd-e19f273fdbf5")
-	)
-	(wire
-		(pts
-			(xy 148.59 138.43) (xy 148.59 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "905a5938-b2a5-4c74-b819-4d45688fe3f3")
 	)
 	(wire
 		(pts
@@ -4205,13 +4215,13 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 142.24) (xy 148.59 142.24)
+			(xy 149.86 170.18) (xy 149.86 171.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9afe9a86-b328-4c69-aa14-cdedb3f54353")
+		(uuid "9a9cdf18-06c6-4868-baa4-0b8372119191")
 	)
 	(wire
 		(pts
@@ -4245,26 +4255,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 142.24) (xy 156.21 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a29fabbf-1391-415a-8500-6f318b64bf2a")
-	)
-	(wire
-		(pts
-			(xy 148.59 130.81) (xy 152.4 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad4c4e66-b35f-4fda-863b-2013dbb9a86a")
-	)
-	(wire
-		(pts
 			(xy 227.33 44.45) (xy 204.47 44.45)
 		)
 		(stroke
@@ -4285,7 +4275,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 138.43) (xy 156.21 142.24)
+			(xy 156.21 152.4) (xy 156.21 156.21)
 		)
 		(stroke
 			(width 0)
@@ -4305,6 +4295,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 132.08) (xy 153.67 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3a9fbe3-f7ef-426f-a52c-f8fe8e57e4e8")
+	)
+	(wire
+		(pts
 			(xy 209.55 54.61) (xy 217.17 54.61)
 		)
 		(stroke
@@ -4312,16 +4312,6 @@
 			(type default)
 		)
 		(uuid "bad61c90-7b4b-42cf-bc73-f28e7d166542")
-	)
-	(wire
-		(pts
-			(xy 152.4 130.81) (xy 156.21 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc065b69-12c4-45c7-ae54-149de51b9d28")
 	)
 	(wire
 		(pts
@@ -4422,16 +4412,6 @@
 			(type default)
 		)
 		(uuid "d9522c32-af86-4298-ae63-0d2abe67ab1f")
-	)
-	(wire
-		(pts
-			(xy 153.67 156.21) (xy 153.67 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dacb6bb0-4b62-4526-8b72-2bd679088e4b")
 	)
 	(wire
 		(pts
@@ -4784,7 +4764,7 @@
 		(uuid "d6bfe557-894b-43ce-a37f-8619320d89d6")
 	)
 	(label "scl"
-		(at 156.21 156.21 0)
+		(at 156.21 154.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5439,7 +5419,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 62.992 182.88 90)
 			(hide yes)
 			(show_name no)
@@ -5560,94 +5540,6 @@
 			(project "i2cToSpi"
 				(path "/3387e41b-3c73-4eff-86f2-e9fb0eddbf38"
 					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_02x02_Top_Bottom")
-		(at 151.13 149.86 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "21563bca-edf1-4144-b317-9855c6429281")
-		(property "Reference" "J5"
-			(at 156.21 147.3199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "I2C"
-			(at 156.21 149.8599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical"
-			(at 151.13 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 151.13 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, double row, 02x02, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 151.13 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "e8c97301-48c2-444a-9a55-693fdeedb23e")
-		)
-		(pin "2"
-			(uuid "09016a39-838e-4e55-bf6a-cffdf20879da")
-		)
-		(pin "1"
-			(uuid "d623f435-8f59-4b2e-b3d7-bc386041dc81")
-		)
-		(pin "4"
-			(uuid "f5cca455-bafb-4400-a622-705bb015cbe1")
-		)
-		(instances
-			(project "i2cToSpi"
-				(path "/3387e41b-3c73-4eff-86f2-e9fb0eddbf38"
-					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -5888,7 +5780,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 149.86 171.45 0)
+		(at 149.86 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5899,7 +5791,7 @@
 		(fields_autoplaced yes)
 		(uuid "28d328f8-5826-4fef-8d5f-9a2999d5ffee")
 		(property "Reference" "#PWR016"
-			(at 149.86 175.26 0)
+			(at 149.86 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5910,7 +5802,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 149.86 166.37 0)
+			(at 149.86 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5920,7 +5812,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 149.86 171.45 0)
+			(at 149.86 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5931,7 +5823,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 171.45 0)
+			(at 149.86 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5942,7 +5834,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 149.86 171.45 0)
+			(at 149.86 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6395,7 +6287,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 134.62 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6609,6 +6501,94 @@
 			(project "i2cToSpi"
 				(path "/3387e41b-3c73-4eff-86f2-e9fb0eddbf38"
 					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x02_Top_Bottom")
+		(at 151.13 139.7 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "486e1701-cf7b-4476-ad62-f842a1890b76")
+		(property "Reference" "J5"
+			(at 156.21 137.1599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C"
+			(at 156.21 139.6999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical"
+			(at 151.13 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x02, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 151.13 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "3b882e70-974a-44c4-892d-5152f34a9282")
+		)
+		(pin "2"
+			(uuid "c7930ce1-aa37-4e07-b4cc-ca19734ef14d")
+		)
+		(pin "1"
+			(uuid "5dad3619-4af8-4f88-88f4-1bf5508a5029")
+		)
+		(pin "4"
+			(uuid "b39bf744-897d-44c8-a65d-0728734f1b98")
+		)
+		(instances
+			(project "i2cToSpi"
+				(path "/3387e41b-3c73-4eff-86f2-e9fb0eddbf38"
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -6886,7 +6866,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO7380_Pad"
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad"
 			(at 190.5 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -7040,7 +7020,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO7380_Pad"
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad"
 			(at 190.5 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -7116,7 +7096,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO7380_Pad"
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad"
 			(at 190.5 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -7544,7 +7524,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 68.072 71.12 90)
 			(hide yes)
 			(show_name no)
@@ -8503,7 +8483,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Horizontal"
 			(at 127 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8926,7 +8906,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO7380_Pad"
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad"
 			(at 190.5 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -8970,7 +8950,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 156.21 134.62 0)
+		(at 156.21 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8981,7 +8961,7 @@
 		(fields_autoplaced yes)
 		(uuid "cc064db2-477a-4030-a03f-9758c2ec69fa")
 		(property "Reference" "R9"
-			(at 158.75 133.3499 0)
+			(at 158.75 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8992,7 +8972,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 158.75 135.8899 0)
+			(at 158.75 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9002,8 +8982,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 154.432 134.62 90)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 154.432 148.59 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9014,7 +8994,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 134.62 0)
+			(at 156.21 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9025,7 +9005,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 156.21 134.62 0)
+			(at 156.21 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9084,7 +9064,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 132.842 71.12 90)
 			(hide yes)
 			(show_name no)
@@ -9166,7 +9146,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 47.752 182.88 90)
 			(hide yes)
 			(show_name no)
@@ -9248,7 +9228,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 55.372 182.88 90)
 			(hide yes)
 			(show_name no)
@@ -9298,7 +9278,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 148.59 134.62 0)
+		(at 147.32 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9309,7 +9289,7 @@
 		(fields_autoplaced yes)
 		(uuid "dd74e863-ec54-4873-8f6c-91929fbacf70")
 		(property "Reference" "R8"
-			(at 151.13 133.3499 0)
+			(at 149.86 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9320,7 +9300,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 151.13 135.8899 0)
+			(at 149.86 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9330,8 +9310,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 146.812 134.62 90)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 145.542 148.59 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9342,7 +9322,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 134.62 0)
+			(at 147.32 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9353,7 +9333,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 148.59 134.62 0)
+			(at 147.32 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
